@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pdf
+feedback_results.csv
+baseline.csv
